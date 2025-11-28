@@ -1,0 +1,332 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-color: black;
+}
+
+.container {
+  width: 1340px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.rasm2 {
+  width: 100px;
+  height: 100px;
+}
+.weds {
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  justify-content: space-between;
+}
+.aqsw {
+  color: rgb(248, 178, 49);
+}
+.buton {
+  background-color: orange;
+  color: white;
+  border-radius: 8px;
+  width: 100px;
+  height: 40px;
+}
+.buton:hover {
+  background-color: white;
+  color: black;
+}
+.ism1 {
+  color: white;
+  font-size: 18px;
+}
+.ism2 {
+  color: orange;
+}
+.ism3 {
+  color: white;
+}
+.pop1 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: dimgray;
+  width: 400px;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+.sos1 {
+  display: flex;
+  gap: 300px;
+  align-items: center;
+  padding-top: 40px;
+}
+.rasm11 {
+  width: 400px;
+  height: 400px;
+  border-radius: 25px;
+  transition: 2s;
+}
+.rasm11:hover {
+  transform: scale(1.2);
+}
+.btn1 {
+  background-color: orange;
+  width: 80px;
+  border-radius: 8px;
+  padding: 5px;
+}
+.btn1:hover {
+  background-color: white;
+}
+.btn2 {
+  width: 120px;
+  border-radius: 8px;
+  padding: 5px;
+}
+.btn2:hover {
+  background-color: orange;
+}
+.as1 {
+  width: 100%;
+  border-radius: 30px;
+}
+.olop {
+  color: white;
+  text-align: center;
+}
+.slark {
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+  transition: 1s;
+}
+.slark:hover {
+  transform: scale(1.2);
+}
+.qast {
+  background-color: #032433;
+  width: 300px;
+  border-radius: 25px;
+  justify-content: center;
+  text-align: center;
+  font-size: 18px;
+}
+.cost {
+  color: orange;
+}
+.cost2 {
+  color: white;
+}
+.post1 {
+  display: flex;
+  gap: 200px;
+  padding-top: 40px;
+}
+.zdzv {
+  display: flex;
+  padding-top: 40px;
+  gap: 200px;
+}
+.wow1 {
+  display: flex;
+  padding-top: 40px;
+  gap: 200px;
+}
+.zasc {
+  text-align: center;
+  color: white;
+}
+.loko {
+  padding-top: 40px;
+}
+.dest1 {
+  width: 400px;
+  height: 400px;
+  border-radius: 25px;
+  transition: 2s;
+}
+.dest1:hover {
+  transform: scale(1.2);
+}
+.wnz1 {
+  padding-top: 20px;
+}
+.sad1 {
+  color: white;
+  font-size: 19px;
+}
+.kok1 {
+  background-color: orange;
+  color: white;
+  padding: 8px;
+  width: 160px;
+  border-radius: 8px;
+}
+.kok1:hover {
+  background-color: white;
+  color: black;
+}
+.dazdtr {
+  display: flex;
+  align-items: center;
+  gap: 300px;
+}
+.most1 {
+  color: orange;
+  font-size: 20px;
+  text-align: center;
+}
+
+.figma1 {
+  color: white;
+  font-size: 19px;
+  text-align: center;
+}
+.nom12 {
+  display: flex;
+  padding-top: 40px;
+  gap: 100px;
+}
+.olots {
+  width: 200px;
+  height: 200px;
+}
+.molotv {
+  color: white;
+  text-align: center;
+}
+.zxz {
+  padding-top: 30px;
+}
+.cvc {
+  color: white;
+  background-color: orange;
+  width: 350px;
+  padding: 7px;
+  margin-top: 317px;
+  border-radius: 20px;
+}
+.cvc:hover {
+  background-color: white;
+  color: black;
+}
+.bnb {
+  background-image: url(./pizzashop1.jpg);
+  width: 350px;
+  height: 350px;
+  border-radius: 20px;
+  transition: 1s;
+}
+.bnb:hover {
+  transform: scale(1.1);
+}
+.mnm {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+}
+.mnm1 {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  padding-top: 50px;
+}
+.pip1 {
+  color: white;
+  text-align: center;
+}
+.pip2 {
+  color: white;
+  text-align: center;
+  font-size: 18px;
+}
+.boxx1 {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+.boxx3 {
+  margin-top: 20px;
+}
+.god1 {
+  width: 300px;
+  background-color: rgb(246, 242, 242);
+  padding: 5px;
+  border-radius: 10px;
+}
+.god2 {
+  width: 300px;
+  background-color: rgb(246, 242, 242);
+  padding: 5px;
+  border-radius: 10px;
+}
+.kok12 {
+  margin-top: 20px;
+}
+.dfg1 {
+  background-color: orange;
+  color: white;
+  width: 150px;
+  border-radius: 15px;
+  padding: 5px;
+}
+.dfg1:hover {
+  background-color: white;
+  color: black;
+}
+.klk1 {
+  text-align: center;
+  padding-top: 60px;
+}
+
+body {
+  background: #111;
+  color: white;
+  font-family: Arial;
+}
+
+.skills {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 60px;
+}
+
+.skill {
+  text-align: center;
+}
+
+.circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  background: conic-gradient(#ff6600 var(--percent), #333 var(--percent));
+  border: 8px solid #ff6600;
+  transition: 0.3s ease;
+}
+
+.circle:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 22px #ff6600, 0 0 50px #ff6600;
+  border-color: #ff7b00;
+}
+
+.circle:hover span {
+  transform: scale(1.1);
+}
+
+.circle span {
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.skill p {
+  margin-top: 10px;
+  font-size: 20px;
+}
